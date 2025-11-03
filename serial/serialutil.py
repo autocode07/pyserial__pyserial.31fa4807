@@ -253,8 +253,7 @@ class SerialBase(io.RawIOBase):
 
     @property
     def port(self):
-        """\
-        Get the current port setting. The value that was passed on init or using
+        """    Get the current port setting. The value that was passed on init or using
         setPort() is passed back.
         """
         return self._port
