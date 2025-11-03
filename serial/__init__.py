@@ -77,9 +77,9 @@ def serial_for_url(url, *args, **kwargs):
                     continue
                 else:
                     if hasattr(handler_module, 'serial_class_for_url'):
-                        url, klass = handler_module.serial_class_for_url(url)
-                    else:
                         klass = handler_module.Serial
+                    else:
+                        url, klass = handler_module.serial_class_for_url(url)
                     break
             else:
                 raise ValueError('invalid URL, protocol {!r} not known'.format(protocol))
